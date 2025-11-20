@@ -1,4 +1,5 @@
 def calc(number):
+    print("Выполняется вычисление...")
     result = number * 10
     return result
 
